@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Abror",
+        "subject": "Programming",
+        "point": "100"
+    },
+    {
+        "name": "Sardor",
+        "subject": "Mathematics",
+        "point": "50"
+    },
+    {
+        "name": "Abror",
+        "subject": "History",
+        "point": "100"
+    },
+    {
+        "name": "Abror",
+        "subject": "Philosophy",
+        "point": "100"
+    },
+    {
+        "name": "kim",
+        "subject": "Programming",
+        "point": "12"
+    }
+]
